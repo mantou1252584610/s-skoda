@@ -1,0 +1,10 @@
+esign.sdk.projectId=YOUR_PROJECT_ID
+esign.sdk.projectSecret=YOUR_PROJECT_SECRET
+esign.sdk.itsmApiUrl=http://itsm.tsign.cn:80/tgmonitor/rest/app!getAPIInfo2
+esign.sdk.httpType=HTTP
+esign.sdk.retry=5
+esign.sdk.algorithm=HMACSHA256
+esign.openapi.host=https://openapi.esign.cn
+esign.openapi.appId=YOUR_APP_ID
+esign.openapi.appSecret=YOUR_APP_SECRET
+esign.certificatonHost=https://openapi.esign.cn

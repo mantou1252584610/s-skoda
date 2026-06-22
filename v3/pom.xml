@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.eskoda</groupId>
+        <artifactId>e-skoda-parent</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <artifactId>e-skoda-v3</artifactId>
+    <name>e-skoda-v3</name>
+    <description>e签宝3.0 SDK (paas-sdk) 本地接口测试工具</description>
+
+    <properties>
+        <fastjson.version>1.2.62</fastjson.version>
+        <hutool.version>5.8.16</hutool.version>
+        <junit.version>4.13.2</junit.version>
+    </properties>
+
+    <dependencies>
+        <!-- e签宝3.0 SDK (paas-sdk) -->
+        <dependency>
+            <groupId>esign-cn</groupId>
+            <artifactId>paas-sdk</artifactId>
+            <version>3.0.14</version>
+        </dependency>
+        <dependency>
+            <groupId>com.timevale</groupId>
+            <artifactId>utils</artifactId>
+            <version>3.0.6.2142</version>
+        </dependency>
+        <dependency>
+            <groupId>com.timevale</groupId>
+            <artifactId>tgtext</artifactId>
+            <version>3.3.49.2142</version>
+        </dependency>
+        <dependency>
+            <groupId>com.timevale</groupId>
+            <artifactId>smUtil</artifactId>
+            <version>1.3.3.2142</version>
+        </dependency>
+
+        <!-- HTTP & JSON -->
+        <dependency>
+            <groupId>com.alibaba</groupId>
+            <artifactId>fastjson</artifactId>
+            <version>${fastjson.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>cn.hutool</groupId>
+            <artifactId>hutool-http</artifactId>
+            <version>${hutool.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>cn.hutool</groupId>
+            <artifactId>hutool-crypto</artifactId>
+            <version>${hutool.version}</version>
+        </dependency>
+
+        <!-- commons -->
+        <dependency>
+            <groupId>commons-lang</groupId>
+            <artifactId>commons-lang</artifactId>
+            <version>2.6</version>
+        </dependency>
+        <dependency>
+            <groupId>com.google.code.gson</groupId>
+            <artifactId>gson</artifactId>
+            <version>2.8.2</version>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.httpcomponents</groupId>
+            <artifactId>httpclient</artifactId>
+            <version>4.5.13</version>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.httpcomponents</groupId>
+            <artifactId>httpmime</artifactId>
+            <version>4.5.13</version>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.commons</groupId>
+            <artifactId>commons-lang3</artifactId>
+            <version>3.12.0</version>
+        </dependency>
+        <dependency>
+            <groupId>commons-codec</groupId>
+            <artifactId>commons-codec</artifactId>
+            <version>1.15</version>
+        </dependency>
+
+        <!-- log -->
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-simple</artifactId>
+            <version>1.7.36</version>
+        </dependency>
+
+        <!-- test -->
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>${junit.version}</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.poi</groupId>
+            <artifactId>poi</artifactId>
+            <version>3.17</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+</project>

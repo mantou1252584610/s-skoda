@@ -1,0 +1,37 @@
+# ===========================================
+# e签宝配置模板（复制为 esign-config.properties 后填写）
+# ===========================================
+
+# 旧版SDK配置
+esign.sdk.projectId=YOUR_PROJECT_ID
+esign.sdk.projectSecret=YOUR_PROJECT_SECRET
+esign.sdk.itsmApiUrl=http://itsm.tsign.cn:80/tgmonitor/rest/app!getAPIInfo2
+esign.sdk.httpType=HTTP
+esign.sdk.retry=5
+esign.sdk.algorithm=HMACSHA256
+
+# 新版OPEN API配置
+esign.openapi.host=https://openapi.esign.cn
+esign.openapi.appId=YOUR_APP_ID
+esign.openapi.appSecret=YOUR_APP_SECRET
+
+# 个人实名认证相关
+esign.person.projectId=YOUR_PROJECT_ID
+esign.person.projectSecret=YOUR_PROJECT_SECRET
+esign.person.telecomAuthUrl=http://itsm.tsign.cn:80/realname/rest/external/person/telecomAuth
+esign.person.signerCertificationUrl=https://o.tsign.cn/openrealname-service/url/individual
+esign.person.signerCertificationResult=https://o.tsign.cn/openrealname-service/query/psn/result
+esign.person.createCertificationAccount=https://o.tsign.cn/opentreaty-service/account/create/person/v2
+esign.person.updateCertificationAccount=https://o.tsign.cn/opentreaty-service/account/person/update
+
+# 实名认证Host（新版OPEN API企业/个人认证）
+esign.certificatonHost=https://openapi.esign.cn
+
+# 旧版V2实名认证URL
+esign.person.v2.signerCertificationUrl=https://o.tsign.cn/openrealname-service/url/individual
+esign.person.v2.signerCertificationResult=https://o.tsign.cn/openrealname-service/query/psn/result
+esign.person.v2.createCertificationAccount=https://o.tsign.cn/opentreaty-service/account/create/person/v2
+esign.person.v2.updateCertificationAccount=https://o.tsign.cn/opentreaty-service/account/person/update
+
+# 通知地址
+esign.notify.url=YOUR_NOTIFY_URL

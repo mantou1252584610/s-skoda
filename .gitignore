@@ -1,0 +1,12 @@
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+
+# Maven
+target/
+
+# Local e签宝 credentials (copy from esign-config.properties.example)
+**/esign-config.properties
